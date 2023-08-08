@@ -1,8 +1,13 @@
 Screenshot of ERD on chess games data:
 
-<img width="565" alt="Screenshot 2023-08-07 at 11 18 33 PM" src="https://github.com/JusungPark6/Database/assets/56177373/1733ae9e-d559-4710-9e19-01136097f2f5">
+
+<img width="541" alt="Screenshot 2023-08-07 at 11 49 09 PM" src="https://github.com/JusungPark6/Database/assets/56177373/e11cbcec-20e9-40f4-b748-00d4de03193b">
+
+
 
 [Link to the ERD file.](https://github.com/JusungPark6/Database/blob/main/Chess_Games_Data_ERD.mwb).
+___
+
 
 # Psuedocode for Database Build Plan
 ### Pre-import Manipulation
