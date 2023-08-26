@@ -3,7 +3,7 @@ ___
 
 ## Creating the Schema
 
-I used the tool "Forward Engineering" that made the creation of the schema much easier as I already had created the ERD model for my database. This tool generated the script to create the schema. However, I ran into an error "Error Code: 1822. Failed to add the foreign key constraint." This was fixed by making sure the attributes in my schema were referencing the correct attributes in other tables through the foreign keys.
+I used the tool "Forward Engineering" that made the creation of the schema much easier as I already had created the ERD model for my database. This tool generated the script to create the schema. However, I ran into an error "Error Code: 1822. Failed to add the foreign key constraint." This was fixed by making sure the attributes in my schema were referencing the correct attributes in other tables through the foreign keys. [Here](https://github.com/JusungPark6/Database/blob/main/schema_creation_script.sql) is the script that was created using the Forward Engineering Tool and what I used to create the database.
 
 <img width="895" alt="Screenshot 2023-08-15 at 7 45 24 PM" src="https://github.com/JusungPark6/Database/assets/56177373/5602c7d3-972b-4e6a-a1d6-a9f318968c72">
 <img width="890" alt="Screenshot 2023-08-15 at 7 46 39 PM" src="https://github.com/JusungPark6/Database/assets/56177373/87493ec0-da78-4664-85c9-0bd131a16f4a">
@@ -28,7 +28,7 @@ I then ran into this error: "Unhandled exception: 'ascii' codec can't decode byt
 
 <img width="200" alt="Screenshot 2023-08-23 at 4 18 48 PM" src="https://github.com/JusungPark6/Database/assets/56177373/8f9c9486-e6af-4780-bece-84eed26c6934">
 
-After the import process, I still had to clean up some data points and columns. I had created a username attribute that contained the usernames of all the players in the database, which included all the black players and white players, with no duplicate players. Then, I created scripts to import all the data accordingly into the tables that I had created with the schema creation tool. I had to modify the column types for `result` and `moves` in the table `Game_details` as the original types I had created the columns as was not big enough to fit the data that was being imported into them. The queries used can be found here.
+After the import process, I still had to clean up some data points and columns. I had created a username attribute that contained the usernames of all the players in the database, which included all the black players and white players, with no duplicate players. Then, I created scripts to import all the data accordingly into the tables that I had created with the schema creation tool. I had to modify the column types for `result` and `moves` in the table `Game_details` as the original types I had created the columns as was not big enough to fit the data that was being imported into them. The queries used can be found [here](https://github.com/JusungPark6/Database/blob/main/DataImportScript.sql).
 
 <img width="176" alt="Screenshot 2023-08-26 at 5 59 11 PM" src="https://github.com/JusungPark6/Database/assets/56177373/c2afe5b3-8090-4f4c-8868-578c182b4e3d">
 <img width="213" alt="Screenshot 2023-08-26 at 5 59 02 PM" src="https://github.com/JusungPark6/Database/assets/56177373/591d76e2-3e86-447f-bdfc-912999f6b58e">
@@ -37,4 +37,10 @@ After the import process, I still had to clean up some data points and columns. 
 
 ## SQL Query Execution
 
-A question I had asked in Milestone 1 was: "
+A question I had asked in Milestone 1 was: In games between players rated above 2400, which opening after white played d4 did black have the greatest win rate with?
+
+With the help of online resources, SQL documentation, and ChatGPT, I used [this](https://github.com/JusungPark6/Database/blob/main/Milestone1query.sql) query to find the answer to that question.
+
+<img width="851" alt="Screenshot 2023-08-26 at 6 15 53 PM" src="https://github.com/JusungPark6/Database/assets/56177373/d281b585-5537-4078-b86e-605f5788426b">
+
+Right now the query outputs the most winning response to white playing d4 as the first move, which is d5. It also outputs the total number of games played in the database with a 1. d4 d5 start, as well as how many of those games resulted in black winning, and the winning percentage of black if this opening is played.
