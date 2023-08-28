@@ -1,6 +1,9 @@
 # Chess Database Visualizer
 ___
 
+<img width="833" alt="Screenshot 2023-08-28 at 7 53 19 PM" src="https://github.com/JusungPark6/Database/assets/56177373/3b9e4579-16d1-4473-a115-07e3fbc460a1">
+
+
 This is the project site for my final project for the class COSC 61: Database System. My goal was to find interesting datasets and design and build a database out of the datasets, explore findings using SQL queries, and add interesting features to the database.
 
 I created a Chess Game Data Visualizer for my Database Systems final project.
